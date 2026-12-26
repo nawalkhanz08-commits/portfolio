@@ -11,7 +11,7 @@ const projects = [
     category: 'Web Development',
     tech: ['HTML5', 'CSS3', 'Tailwind', 'JavaScript'],
     github: 'https://github.com/nawalkhanz08-commits',
-    demo: '#'
+    demo: '/demo/futurehome/'
   },
   {
     id: 2,
@@ -21,7 +21,7 @@ const projects = [
     category: 'Web Development',
     tech: ['React.js', 'JavaScript', 'Tailwind CSS', 'REST API'],
     github: 'https://github.com/nawalkhanz08-commits',
-    demo: '#'
+    demo: '/demo/netflix/'
   },
   {
     id: 3,
@@ -31,7 +31,7 @@ const projects = [
     category: 'Web Development',
     tech: ['HTML5', 'CSS3', 'JavaScript'],
     github: 'https://github.com/nawalkhanz08-commits',
-    demo: '#'
+    demo: '/demo/coffee/'
   },
   {
     id: 4,
@@ -72,6 +72,16 @@ const projects = [
     tech: ['Logo', 'Reels', 'Education'],
     github: 'https://github.com/nawalkhanz08-commits',
     demo: '#'
+  },
+  {
+    id: 8,
+    title: 'Service Posters',
+    description: 'Poster designs for logo design, reels editing and website services, made for social media promotion.',
+    image: '/poster-logo.jpg',
+    category: 'Graphic Design',
+    tech: ['Posters', 'Social Media', 'Branding'],
+    github: 'https://github.com/nawalkhanz08-commits',
+    demo: '/poster-reels.jpg'
   }
 ];
 
@@ -124,8 +134,11 @@ export const Projects = () => {
                         {project.category}
                       </span>
                     </div>
-                    
-
+                    {project.demo && project.demo !== '#' && (
+                      <a href={project.demo} target="_blank" rel="noreferrer" className="inline-flex items-center justify-center px-5 py-2.5 rounded-xl bg-gradient-to-r from-primary to-blue-600 text-white font-semibold text-sm hover:scale-[1.03] transition-transform">
+                        Live Demo
+                      </a>
+                    )}
                   </div>
                   
                   {/* Content Container */}
@@ -145,8 +158,11 @@ export const Projects = () => {
                         </span>
                       ))}
                     </div>
-                    
-
+                    {project.demo && project.demo !== '#' && (
+                      <a href={project.demo} target="_blank" rel="noreferrer" className="inline-flex items-center justify-center px-5 py-2.5 rounded-xl bg-gradient-to-r from-primary to-blue-600 text-white font-semibold text-sm hover:scale-[1.03] transition-transform">
+                        Live Demo
+                      </a>
+                    )}
                   </div>
 
                 </div>

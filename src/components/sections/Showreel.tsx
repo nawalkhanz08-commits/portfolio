@@ -30,6 +30,21 @@ export const Showreel = () => {
             <source src="/showreel.mp4" type="video/mp4" />
           </video>
         </motion.div>
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 mt-8">
+          {[
+            { src: '/video-logo.mp4', title: 'Logo Design' },
+            { src: '/video-reels.mp4', title: 'Reels & Shorts Editing' },
+            { src: '/video-web.mp4', title: 'Website Design' },
+            { src: '/video-thumb.mp4', title: 'YouTube Thumbnails' },
+          ].map((v) => (
+            <div key={v.src} className="glass rounded-3xl overflow-hidden border border-white/10">
+              <video controls preload="metadata" className="w-full aspect-video bg-black">
+                <source src={v.src} type="video/mp4" />
+              </video>
+              <p className="p-4 text-white font-semibold">{v.title}</p>
+            </div>
+          ))}
+        </div>
       </div>
     </section>
   );
