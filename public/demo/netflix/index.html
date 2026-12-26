@@ -29,26 +29,30 @@ footer{padding:34px 5%;color:#777;text-align:center}
 <h1>The Last Kingdom of Stars</h1>
 <p>An epic journey across a broken empire. One warrior, one promise, and a sky full of falling stars.</p>
 <button class="btn">▶ Play</button><button class="btn grey">More Info</button></div>
-<section id="trending"><h2>Trending Now</h2><div class="row" id="row1"></div></section>
+<section id="trending"><h2>Trending Now</h2><div class="row" id="row1"><p style="color:#999">Loading shows from TVMaze API...</p></div></section>
 <section id="top"><h2>Top Picks For You</h2><div class="row" id="row2"></div></section>
-<footer>StreamFlix UI clone — demo project by Nawal Khan. All titles are fictional.</footer>
+<footer>StreamFlix UI clone — demo project by Nawal Khan. Live show data and posters from the free TVMaze API.</footer>
 <script>
-const movies=[
-["Midnight City","Action • 2026",98,"linear-gradient(160deg,#312e81,#111827)"],
-["The Silent Sea","Drama • 2025",95,"linear-gradient(160deg,#0e7490,#082f49)"],
-["Paper Hearts","Romance • 2026",92,"linear-gradient(160deg,#be185d,#500724)"],
-["Iron Valley","Western • 2024",90,"linear-gradient(160deg,#92400e,#451a03)"],
-["Ghost Frequency","Horror • 2026",89,"linear-gradient(160deg,#365314,#111827)"],
-["Laugh Track","Comedy • 2025",94,"linear-gradient(160deg,#a16207,#422006)"],
-["Orbit Nine","Sci-Fi • 2026",97,"linear-gradient(160deg,#6d28d9,#1e1b4b)"],
-["The Baker's Secret","Family • 2025",91,"linear-gradient(160deg,#c2410c,#431407)"],
-["Crimson Tide Rising","Thriller • 2026",93,"linear-gradient(160deg,#991b1b,#450a0a)"],
-["Winter in Lahore","Drama • 2026",96,"linear-gradient(160deg,#155e75,#0f172a)"],
-["Pixel Quest","Animation • 2025",99,"linear-gradient(160deg,#15803d,#052e16)"],
-["Dark Harvest","Mystery • 2024",88,"linear-gradient(160deg,#44403c,#0c0a09)"]];
-function card(m){return `<div class="movie" data-t="${m[0].toLowerCase()}"><div class="poster" style="background:${m[3]}">${m[0]}</div><div class="info"><span class="rating">${m[2]}% Match</span><p>${m[1]}</p></div></div>`}
-row1.innerHTML=movies.slice(0,6).map(card).join('');
-row2.innerHTML=movies.slice(6).map(card).join('');
+// Live data from TVMaze API (free, no API key needed): https://www.tvmaze.com/api
+// To use TMDB instead, get a free key at themoviedb.org and replace the fetch URL.
+const fallback=[["Midnight City","Action",98],["The Silent Sea","Drama",95],["Paper Hearts","Romance",92],["Iron Valley","Western",90],["Ghost Frequency","Horror",89],["Laugh Track","Comedy",94],["Orbit Nine","Sci-Fi",97],["Winter in Lahore","Drama",96],["Pixel Quest","Animation",99],["Dark Harvest","Mystery",88],["Crimson Tide","Thriller",93],["The Baker's Secret","Family",91]];
+function card(title,genre,rating,img){
+  const poster=img?`<img src="${img}" alt="${title}" style="width:100%;height:240px;object-fit:cover;display:block">`
+    :`<div class="poster" style="background:linear-gradient(160deg,#312e81,#111827)">${title}</div>`;
+  return `<div class="movie" data-t="${title.toLowerCase()}">${poster}<div class="info"><span class="rating">${rating}% Match</span><p>${genre}</p></div></div>`;
+}
+function render(list){
+  row1.innerHTML=list.slice(0,6).map(m=>card(...m)).join('');
+  row2.innerHTML=list.slice(6,12).map(m=>card(...m)).join('');
+}
+fetch('https://api.tvmaze.com/shows?page=1')
+  .then(r=>r.json())
+  .then(shows=>{
+    const list=shows.filter(s=>s.image&&s.rating&&s.rating.average).slice(0,12)
+      .map(s=>[s.name,(s.genres[0]||'Show')+' • '+(s.premiered||'').slice(0,4),Math.round(s.rating.average*10),s.image.medium]);
+    if(list.length>=6) render(list); else render(fallback.map(m=>[...m,null]));
+  })
+  .catch(()=>render(fallback.map(m=>[...m,null])));
 q.addEventListener('input',()=>{const v=q.value.toLowerCase();
 document.querySelectorAll('.movie').forEach(el=>el.style.display=el.dataset.t.includes(v)?'':'none');});
 </script></body></html>
