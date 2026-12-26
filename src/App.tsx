@@ -8,18 +8,12 @@ import { Projects } from './components/sections/Projects';
 import { Experience } from './components/sections/Experience';
 import { Resume } from './components/sections/Resume';
 import { Contact } from './components/sections/Contact';
-import { LoadingScreen } from './components/ui/LoadingScreen';
-import { useState } from 'react';
-import { AnimatePresence } from 'framer-motion';
+import { Showreel } from './components/sections/Showreel';
 
 function App() {
-  const [isLoading, setIsLoading] = useState(true);
 
   return (
     <div className="min-h-screen bg-background text-text font-sans antialiased selection:bg-primary/30 selection:text-white relative">
-      <AnimatePresence>
-        {isLoading && <LoadingScreen onComplete={() => setIsLoading(false)} />}
-      </AnimatePresence>
       {/* Global Animated Background */}
       <div className="fixed inset-0 z-0 pointer-events-none overflow-hidden">
         <div className="absolute inset-0 bg-grid-pattern opacity-30" />
@@ -41,6 +35,7 @@ function App() {
         <About />
         <Skills />
         <Projects />
+        <Showreel />
         <Experience />
         <Resume />
         <Contact />
