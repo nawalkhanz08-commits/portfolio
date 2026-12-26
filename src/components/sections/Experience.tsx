@@ -1,7 +1,20 @@
 import { motion } from 'framer-motion';
-import { Briefcase, Target, Database, Calendar, CheckCircle2 } from 'lucide-react';
+import { Briefcase, Target, Database, Calendar, CheckCircle2, Clapperboard } from 'lucide-react';
 
 const experiences = [
+  {
+    id: 0,
+    title: 'Graphic Designer, Video Editor & Content Creator',
+    date: 'Social Media Accounts • Instagram, TikTok, YouTube',
+    icon: Clapperboard,
+    description: '',
+    details: [
+      'Design logos, banners and YouTube thumbnails; edit daily voice-over reels and Shorts with captions and strong hooks.',
+      'Best-performing reel reached 1,100+ views, 120+ likes and 14 shares in its first day.',
+      'Designed a 407-page fillable PDF journal and a 12-page company portfolio presentation.',
+      'Manage content end to end: design, editing, captions, hashtags and scheduled posting across three platforms.'
+    ]
+  },
   {
     id: 1,
     title: 'Web Development Contractor',

@@ -65,7 +65,7 @@ export const Resume = () => {
                   <User size={20} className="text-primary" /> Professional Summary
                 </h4>
                 <p className="text-secondary-text leading-relaxed">
-                  Motivated and detail-oriented Web Developer skilled in designing and deploying responsive, modern web applications. Proficient across the front-end stack (React.js, JavaScript ES6+, Tailwind CSS, HTML5, CSS3) and back-end fundamentals (Node.js, Supabase, REST APIs, SQL). Combines technical application development with modern AI development workflows (Cursor, Claude, Google Antigravity) and hands-on experience in lead generation and client communications.
+                  Web developer, graphic designer and video editor based in Lahore, available for remote work. Front-end stack: React.js, JavaScript (ES6+), Tailwind CSS, HTML5, CSS3, with back-end fundamentals (Node.js, Supabase, REST APIs, SQL). Designs logos, banners and YouTube thumbnails, and edits daily voice-over reels and Shorts for Instagram, TikTok and YouTube — best reel 1,100+ views in one day. Also experienced in lead generation and client communications.
                 </p>
               </div>
             </motion.div>
@@ -190,7 +190,7 @@ export const Resume = () => {
                   <Globe size={20} className="text-primary" /> Languages
                 </h4>
                 <div className="flex gap-4">
-                  <span className="px-4 py-1.5 bg-white/5 border border-white/10 rounded-lg text-sm text-gray-300">English (Prof)</span>
+                  <span className="px-4 py-1.5 bg-white/5 border border-white/10 rounded-lg text-sm text-gray-300">English (Professional)</span>
                   <span className="px-4 py-1.5 bg-white/5 border border-white/10 rounded-lg text-sm text-gray-300">Urdu (Native)</span>
                 </div>
               </div>
