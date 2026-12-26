@@ -42,10 +42,23 @@ footer{padding:30px 6%;text-align:center;color:#a98a68;border-top:1px solid #3d2
 <option value="600">Iced Coffee — Rs 600</option><option value="650">Mocha — Rs 650</option></select>
 <label>Quantity</label><input id="qty" type="number" value="1" min="1" max="20">
 <label>Add croissant? (Rs 400 each)</label><select id="extra"><option value="0">No</option><option value="400">Yes</option></select>
-<p id="total"></p></div></section>
+<p id="total"></p>
+<label>Your name</label><input id="cname" placeholder="Name">
+<label>Phone / WhatsApp number</label><input id="cphone" placeholder="03xx xxxxxxx">
+<label>Delivery address</label><input id="caddr" placeholder="House, street, area, city">
+<button class="btn" style="width:100%;margin-top:20px;border:0;cursor:pointer" onclick="placeOrder()">Place Order on WhatsApp</button>
+<p id="msg" style="text-align:center;margin-top:14px;color:#e0a458"></p>
+</div></section>
 <footer id="visit">Bean & Brew — Open daily 8 AM to 11 PM<br>Demo project by Nawal Khan</footer>
 <script>
 function calc(){const t=(+drink.value)*(+qty.value||1)+(+extra.value)*(+qty.value||1);
 total.textContent='Your total: Rs '+t.toLocaleString();}
 document.querySelectorAll('select,input').forEach(i=>i.addEventListener('input',calc));calc();
+function placeOrder(){
+  if(!cname.value||!cphone.value||!caddr.value){msg.textContent='Please write your name, phone and address first.';return;}
+  const item=drink.options[drink.selectedIndex].text;
+  const text='New order from Bean & Brew website:%0A'+encodeURIComponent(item+' x '+qty.value+(extra.value>0?' + croissant':''))+'%0A'+encodeURIComponent(total.textContent)+'%0AName: '+encodeURIComponent(cname.value)+'%0APhone: '+encodeURIComponent(cphone.value)+'%0AAddress: '+encodeURIComponent(caddr.value);
+  msg.textContent='Opening WhatsApp with your order...';
+  window.open('https://wa.me/923304621246?text='+text,'_blank');
+}
 </script></body></html>
