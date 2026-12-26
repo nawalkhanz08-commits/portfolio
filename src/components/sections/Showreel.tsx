@@ -26,7 +26,7 @@ export const Showreel = () => {
           transition={{ duration: 0.7 }}
           className="glass rounded-3xl overflow-hidden border border-white/10 shadow-[0_10px_40px_rgba(59,130,246,0.2)]"
         >
-          <video controls preload="metadata" poster="/work-reel-dua.jpg" className="w-full aspect-video bg-black">
+          <video controls preload="metadata" poster="/showreel-cover.jpg" className="w-full aspect-video bg-black">
             <source src="/showreel.mp4" type="video/mp4" />
           </video>
         </motion.div>
