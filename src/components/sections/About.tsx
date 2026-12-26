@@ -28,7 +28,7 @@ export const About = () => {
             className="text-center flex flex-col gap-6"
           >
             <p className="text-base md:text-xl text-secondary-text leading-relaxed font-light">
-              I am Nawal Khan, a 17-year-old passionate Full Stack Web Developer who enjoys building modern, responsive, and user-friendly web applications.
+              I am Nawal Khan, a web developer, graphic designer and video editor from Lahore. I build modern, responsive websites and run daily content for social media accounts on Instagram, TikTok and YouTube — designing logos and thumbnails, editing voice-over reels, and publishing on schedule. One of my reels reached over 1,100 views and 120 likes in its first day.
             </p>
             <p className="text-base md:text-xl text-secondary-text leading-relaxed font-light">
               I have completed a Full Stack Web Development course and continuously improve my skills by building real-world projects. I enjoy solving problems, learning new technologies, and creating clean, modern user experiences.

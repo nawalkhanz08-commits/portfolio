@@ -8,7 +8,7 @@ const projects = [
     title: 'FutureHome - Solar Platform',
     description: 'An interactive web portal showcasing renewable energy products and services. Built responsive grid layouts for mobile, tablet, and desktop screens.',
     image: 'https://images.unsplash.com/photo-1558002038-1055907df827?q=80&w=800&auto=format&fit=crop',
-    category: 'Frontend & Backend',
+    category: 'Web Development',
     tech: ['HTML5', 'CSS3', 'Tailwind', 'JavaScript'],
     github: 'https://github.com/nawalkhanz08-commits',
     demo: '#'
@@ -18,7 +18,7 @@ const projects = [
     title: 'Netflix Interface Clone',
     description: 'A dynamic streaming UI replica featuring real-time movie catalogue fetching via API integration. Implemented modular React components and state management.',
     image: 'https://images.unsplash.com/photo-1574375927938-d5a98e8ffe85?q=80&w=800&auto=format&fit=crop',
-    category: 'Frontend & Backend',
+    category: 'Web Development',
     tech: ['React.js', 'JavaScript', 'Tailwind CSS', 'REST API'],
     github: 'https://github.com/nawalkhanz08-commits',
     demo: '#'
@@ -28,8 +28,48 @@ const projects = [
     title: 'Coffee Shop Interactive App',
     description: 'An engaging storefront website highlighting featured products, menus, and business info with smooth scrolling, intuitive UI navigation, and responsive media queries.',
     image: 'https://images.unsplash.com/photo-1509042239860-f550ce710b93?q=80&w=800&auto=format&fit=crop',
-    category: 'Frontend & Backend',
+    category: 'Web Development',
     tech: ['HTML5', 'CSS3', 'JavaScript'],
+    github: 'https://github.com/nawalkhanz08-commits',
+    demo: '#'
+  },
+  {
+    id: 4,
+    title: 'Sakoon e Dil - Brand & Reels',
+    description: 'Logo, brand identity and daily voice-over reels for an Islamic reminders account on Instagram, TikTok and YouTube. Best reel reached 1,100+ views and 120+ likes in one day.',
+    image: '/work-sakoon-logo.jpg',
+    category: 'Graphic Design & Video',
+    tech: ['Logo Design', 'Reels', 'Video Editing', 'Captions'],
+    github: 'https://github.com/nawalkhanz08-commits',
+    demo: '#'
+  },
+  {
+    id: 5,
+    title: 'Hansi Adda - YouTube Channel',
+    description: 'Logo, banner, thumbnails and family entertainment videos: riddles, cartoon stories and funny Shorts for YouTube.',
+    image: '/work-hansi-logo.jpg',
+    category: 'Graphic Design & Video',
+    tech: ['Logo', 'Banner', 'Thumbnails', 'YouTube'],
+    github: 'https://github.com/nawalkhanz08-commits',
+    demo: '#'
+  },
+  {
+    id: 6,
+    title: '365-Day Islamic Journal',
+    description: '407-page fillable PDF journal designed for phone and print: daily ayat, activities, dua pages, Ramzan and habit trackers, in black and white editions.',
+    image: '/work-thumbnail.jpg',
+    category: 'Graphic Design',
+    tech: ['PDF Design', 'Layout', 'Print Design'],
+    github: 'https://github.com/nawalkhanz08-commits',
+    demo: '#'
+  },
+  {
+    id: 7,
+    title: 'Seekho Coding - Education Brand',
+    description: 'Logo and teaching reels for a web development education account in Urdu.',
+    image: '/work-seekho-logo.jpg',
+    category: 'Graphic Design & Video',
+    tech: ['Logo', 'Reels', 'Education'],
     github: 'https://github.com/nawalkhanz08-commits',
     demo: '#'
   }

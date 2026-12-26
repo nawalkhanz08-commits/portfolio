@@ -5,9 +5,9 @@ import avatarImg from '../../assets/avatar.png';
 
 export const Hero = () => {
   const stats = [
-    { icon: Code, line1: "5+", line2: "Projects Completed" },
-    { icon: Monitor, line1: "Full Stack", line2: "Developer" },
-    { icon: Brain, line1: "AI & Modern", line2: "Web Apps" },
+    { icon: Code, line1: "3", line2: "Web Projects" },
+    { icon: Monitor, line1: "Graphic", line2: "Designer" },
+    { icon: Brain, line1: "Video", line2: "Editor" },
     { icon: Briefcase, line1: "Available", line2: "for Freelance" },
   ];
 
@@ -79,11 +79,13 @@ export const Hero = () => {
             >
               <TypeAnimation
                 sequence={[
-                  'Full Stack Developer',
+                  'Web Developer',
                   2000,
                   'React Developer',
                   2000,
-                  'UI/UX Enthusiast',
+                  'Graphic Designer',
+                  2000,
+                  'Video Editor',
                   2000,
                 ]}
                 wrapper="span"
@@ -99,7 +101,7 @@ export const Hero = () => {
               transition={{ duration: 0.8, ease: "easeOut", delay: 0.3 }}
               className="w-full lg:max-w-xl text-secondary-text text-[16px] md:text-[18px] leading-[1.9] tracking-wide mb-10"
             >
-              Building scalable AI-powered web applications. I specialize in creating clean, modern, and high-performance digital experiences.
+              I build clean, fast websites and create social media content people actually watch — logos, Instagram reels, YouTube thumbnails and digital journals.
             </motion.p>
 
             {/* Call To Action Buttons */}

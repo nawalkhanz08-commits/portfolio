@@ -6,6 +6,7 @@ import {
   SiTailwindcss, SiSupabase, SiVercel, SiNetlify, SiHubspot
 } from 'react-icons/si';
 import { TbApi, TbBrandVscode } from 'react-icons/tb';
+import { FaPalette, FaVideo, FaFilm, FaImages, FaFilePdf, FaYoutube, FaInstagram } from 'react-icons/fa';
 
 const skills = [
   { name: 'HTML5', icon: FaHtml5, color: 'group-hover:text-[#E34F26]' },
@@ -23,6 +24,13 @@ const skills = [
   { name: 'VS Code', icon: TbBrandVscode, color: 'group-hover:text-[#007ACC]' },
   { name: 'Vercel', icon: SiVercel, color: 'group-hover:text-white' },
   { name: 'Netlify', icon: SiNetlify, color: 'group-hover:text-[#00C7B7]' },
+  { name: 'Logo Design', icon: FaPalette, color: 'group-hover:text-[#F59E0B]' },
+  { name: 'Thumbnails', icon: FaImages, color: 'group-hover:text-[#EF4444]' },
+  { name: 'Video Editing', icon: FaVideo, color: 'group-hover:text-[#A855F7]' },
+  { name: 'Reels & Shorts', icon: FaFilm, color: 'group-hover:text-[#EC4899]' },
+  { name: 'YouTube Content', icon: FaYoutube, color: 'group-hover:text-[#FF0000]' },
+  { name: 'Instagram Content', icon: FaInstagram, color: 'group-hover:text-[#E1306C]' },
+  { name: 'PDF / Journal Design', icon: FaFilePdf, color: 'group-hover:text-[#DC2626]' },
 ];
 
 export const Skills = () => {
