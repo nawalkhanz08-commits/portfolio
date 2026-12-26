@@ -1,0 +1,54 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>StreamFlix — Watch Movies & Shows</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:system-ui,Segoe UI,Roboto,sans-serif}
+body{background:#0b0b0f;color:#fff}
+nav{display:flex;justify-content:space-between;align-items:center;padding:16px 5%;position:sticky;top:0;background:rgba(11,11,15,.92);backdrop-filter:blur(8px);z-index:5}
+.logo{font-size:28px;font-weight:900;color:#e50914;letter-spacing:.5px}
+nav a{color:#ddd;text-decoration:none;margin-left:20px}
+.search{background:#1a1a22;border:1px solid #333;color:#fff;padding:10px 14px;border-radius:8px;width:220px}
+.hero{padding:90px 5% 70px;background:linear-gradient(90deg,rgba(0,0,0,.88),rgba(0,0,0,.25)),radial-gradient(900px 500px at 85% 20%,rgba(229,9,20,.45),transparent),linear-gradient(135deg,#1c0a10,#0b0b0f)}
+.hero .badge{background:#e50914;padding:5px 12px;border-radius:6px;font-weight:700;font-size:13px}
+.hero h1{font-size:clamp(40px,7vw,72px);margin:18px 0 12px;max-width:700px;line-height:1.05}
+.hero p{color:#ccc;font-size:18px;max-width:560px;margin-bottom:28px}
+.btn{background:#fff;color:#000;font-weight:800;padding:13px 30px;border-radius:8px;border:0;font-size:17px;cursor:pointer}
+.btn.grey{background:rgba(109,109,110,.7);color:#fff;margin-left:10px}
+section{padding:36px 5%}h2{font-size:25px;margin-bottom:18px}
+.row{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:16px}
+.movie{border-radius:12px;overflow:hidden;background:#16161e;cursor:pointer;transition:transform .25s}
+.movie:hover{transform:scale(1.05)}
+.poster{height:240px;display:flex;align-items:flex-end;padding:14px;font-weight:800;font-size:20px;line-height:1.2}
+.movie .info{padding:12px 14px}.movie .info p{color:#999;font-size:14px;margin-top:4px}
+.rating{color:#46d369;font-weight:700}
+footer{padding:34px 5%;color:#777;text-align:center}
+@media(max-width:640px){nav .links{display:none}.search{width:150px}}
+</style></head><body>
+<nav><div class="logo">STREAMFLIX</div><div class="links"><a href="#">Home</a><a href="#trending">Movies</a><a href="#top">Top 10</a></div>
+<input class="search" id="q" placeholder="Search titles..."></nav>
+<div class="hero"><span class="badge">#1 IN PAKISTAN TODAY</span>
+<h1>The Last Kingdom of Stars</h1>
+<p>An epic journey across a broken empire. One warrior, one promise, and a sky full of falling stars.</p>
+<button class="btn">▶ Play</button><button class="btn grey">More Info</button></div>
+<section id="trending"><h2>Trending Now</h2><div class="row" id="row1"></div></section>
+<section id="top"><h2>Top Picks For You</h2><div class="row" id="row2"></div></section>
+<footer>StreamFlix UI clone — demo project by Nawal Khan. All titles are fictional.</footer>
+<script>
+const movies=[
+["Midnight City","Action • 2026",98,"linear-gradient(160deg,#312e81,#111827)"],
+["The Silent Sea","Drama • 2025",95,"linear-gradient(160deg,#0e7490,#082f49)"],
+["Paper Hearts","Romance • 2026",92,"linear-gradient(160deg,#be185d,#500724)"],
+["Iron Valley","Western • 2024",90,"linear-gradient(160deg,#92400e,#451a03)"],
+["Ghost Frequency","Horror • 2026",89,"linear-gradient(160deg,#365314,#111827)"],
+["Laugh Track","Comedy • 2025",94,"linear-gradient(160deg,#a16207,#422006)"],
+["Orbit Nine","Sci-Fi • 2026",97,"linear-gradient(160deg,#6d28d9,#1e1b4b)"],
+["The Baker's Secret","Family • 2025",91,"linear-gradient(160deg,#c2410c,#431407)"],
+["Crimson Tide Rising","Thriller • 2026",93,"linear-gradient(160deg,#991b1b,#450a0a)"],
+["Winter in Lahore","Drama • 2026",96,"linear-gradient(160deg,#155e75,#0f172a)"],
+["Pixel Quest","Animation • 2025",99,"linear-gradient(160deg,#15803d,#052e16)"],
+["Dark Harvest","Mystery • 2024",88,"linear-gradient(160deg,#44403c,#0c0a09)"]];
+function card(m){return `<div class="movie" data-t="${m[0].toLowerCase()}"><div class="poster" style="background:${m[3]}">${m[0]}</div><div class="info"><span class="rating">${m[2]}% Match</span><p>${m[1]}</p></div></div>`}
+row1.innerHTML=movies.slice(0,6).map(card).join('');
+row2.innerHTML=movies.slice(6).map(card).join('');
+q.addEventListener('input',()=>{const v=q.value.toLowerCase();
+document.querySelectorAll('.movie').forEach(el=>el.style.display=el.dataset.t.includes(v)?'':'none');});
+</script></body></html>
