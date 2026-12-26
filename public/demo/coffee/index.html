@@ -1,0 +1,51 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bean & Brew — Coffee Shop</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Georgia,'Times New Roman',serif}
+body{background:#17100b;color:#f5e9dc}
+nav{display:flex;justify-content:space-between;align-items:center;padding:18px 6%;position:sticky;top:0;background:rgba(23,16,11,.92);backdrop-filter:blur(8px)}
+.logo{font-size:25px;font-weight:700}.logo span{color:#e0a458}
+nav a{color:#e8d5bd;text-decoration:none;margin-left:22px;font-family:system-ui}
+.hero{padding:90px 6%;text-align:center;background:radial-gradient(800px 450px at 50% 0%,rgba(224,164,88,.28),transparent)}
+.hero .cup{font-size:74px}.hero h1{font-size:clamp(38px,6vw,66px);margin:14px 0}
+.hero h1 span{color:#e0a458;font-style:italic}
+.hero p{color:#d9c3a5;font-size:19px;max-width:600px;margin:0 auto 30px;font-family:system-ui}
+.btn{background:#e0a458;color:#241304;font-weight:800;padding:14px 28px;border-radius:30px;text-decoration:none;font-family:system-ui}
+section{padding:60px 6%}h2{font-size:34px;text-align:center;margin-bottom:8px}h2 span{color:#e0a458;font-style:italic}
+.sub{text-align:center;color:#c9ab84;margin-bottom:34px;font-family:system-ui}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px;max-width:1050px;margin:auto}
+.card{background:#221710;border:1px solid #3d2a1a;border-radius:18px;padding:26px;text-align:center}
+.card .icon{font-size:46px}.card h3{margin:12px 0 6px}.card p{color:#c9ab84;font-family:system-ui;font-size:15px}
+.price{color:#e0a458;font-size:23px;font-weight:700;margin-top:12px}
+.order{max-width:560px;margin:auto;background:#221710;border:1px solid #3d2a1a;border-radius:18px;padding:28px;font-family:system-ui}
+.order label{display:block;margin:14px 0 6px;color:#d9c3a5}
+.order select,.order input{width:100%;padding:13px;border-radius:10px;border:1px solid #3d2a1a;background:#17100b;color:#fff;font-size:16px}
+#total{margin-top:18px;font-size:20px;color:#e0a458;font-weight:800;text-align:center}
+footer{padding:30px 6%;text-align:center;color:#a98a68;border-top:1px solid #3d2a1a;font-family:system-ui}
+@media(max-width:640px){nav .links{display:none}}
+</style></head><body>
+<nav><div class="logo">Bean <span>&</span> Brew</div><div class="links"><a href="#menu">Menu</a><a href="#order">Order</a><a href="#visit">Visit Us</a></div></nav>
+<div class="hero"><div class="cup">☕</div><h1>Slow mornings,<br><span>perfect coffee.</span></h1>
+<p>Freshly roasted beans, baked-every-morning pastries and a quiet corner to work, read or meet friends.</p>
+<a class="btn" href="#menu">See the Menu</a></div>
+<section id="menu"><h2>Our <span>Menu</span></h2><p class="sub">Made fresh, all day</p><div class="grid">
+<div class="card"><div class="icon">☕</div><h3>Espresso</h3><p>Double shot, rich crema</p><div class="price">Rs 350</div></div>
+<div class="card"><div class="icon">🥛</div><h3>Cafe Latte</h3><p>Silky steamed milk, latte art</p><div class="price">Rs 550</div></div>
+<div class="card"><div class="icon">🧊</div><h3>Iced Coffee</h3><p>Cold brew over ice, lightly sweet</p><div class="price">Rs 600</div></div>
+<div class="card"><div class="icon">🍫</div><h3>Mocha</h3><p>Espresso, chocolate, whipped cream</p><div class="price">Rs 650</div></div>
+<div class="card"><div class="icon">🥐</div><h3>Butter Croissant</h3><p>Baked fresh every morning</p><div class="price">Rs 400</div></div>
+<div class="card"><div class="icon">🍰</div><h3>Cheesecake Slice</h3><p>New York style, berry topping</p><div class="price">Rs 700</div></div>
+</div></section>
+<section id="order"><h2>Quick <span>Order</span></h2><p class="sub">Pick your drink, we will keep it warm</p>
+<div class="order"><label>Drink</label><select id="drink">
+<option value="350">Espresso — Rs 350</option><option value="550">Cafe Latte — Rs 550</option>
+<option value="600">Iced Coffee — Rs 600</option><option value="650">Mocha — Rs 650</option></select>
+<label>Quantity</label><input id="qty" type="number" value="1" min="1" max="20">
+<label>Add croissant? (Rs 400 each)</label><select id="extra"><option value="0">No</option><option value="400">Yes</option></select>
+<p id="total"></p></div></section>
+<footer id="visit">Bean & Brew — Open daily 8 AM to 11 PM<br>Demo project by Nawal Khan</footer>
+<script>
+function calc(){const t=(+drink.value)*(+qty.value||1)+(+extra.value)*(+qty.value||1);
+total.textContent='Your total: Rs '+t.toLocaleString();}
+document.querySelectorAll('select,input').forEach(i=>i.addEventListener('input',calc));calc();
+</script></body></html>
