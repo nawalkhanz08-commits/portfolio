@@ -11,7 +11,7 @@ const projects = [
     category: 'Web Development',
     tech: ['React', 'TypeScript', 'Tailwind CSS', 'Supabase'],
     github: 'https://github.com/nawalkhanz08-commits/futurehome',
-    demo: '/demo/futurehome/'
+    demo: 'https://futurehome-kappa.vercel.app'
   },
   {
     id: 2,
@@ -77,11 +77,21 @@ const projects = [
     id: 8,
     title: 'Service Posters',
     description: 'Poster designs for logo design, reels editing and website services, made for social media promotion.',
-    image: '/poster-logo.jpg',
+    image: '/poster-collage.jpg',
     category: 'Graphic Design',
     tech: ['Posters', 'Social Media', 'Branding'],
     github: 'https://github.com/nawalkhanz08-commits',
-    demo: '/poster-reels.jpg'
+    demo: '/poster-collage.jpg'
+  },
+  {
+    id: 9,
+    title: 'Premium Logo Designs',
+    description: 'Unique logo concepts for different brands: golden coffee cup, emerald geometric fox for a tech startup, and rose-gold lotus for a beauty salon.',
+    image: '/logo-designs.jpg',
+    category: 'Graphic Design',
+    tech: ['Logo Design', 'Branding', 'Brand Identity'],
+    github: 'https://github.com/nawalkhanz08-commits',
+    demo: '/logo-designs.jpg'
   }
 ];
 

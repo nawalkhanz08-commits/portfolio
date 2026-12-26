@@ -36,6 +36,7 @@ export const Showreel = () => {
             { src: '/video-reels.mp4', title: 'Reels & Shorts Editing' },
             { src: '/video-web.mp4', title: 'Website Design' },
             { src: '/video-thumb.mp4', title: 'YouTube Thumbnails' },
+            { src: '/video-logos.mp4', title: 'Premium Logo Designs' },
           ].map((v) => (
             <div key={v.src} className="glass rounded-3xl overflow-hidden border border-white/10">
               <video controls preload="metadata" className="w-full aspect-video bg-black">
