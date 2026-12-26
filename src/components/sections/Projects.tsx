@@ -6,10 +6,10 @@ const projects = [
   {
     id: 1,
     title: 'FutureHome - Solar Platform',
-    description: 'An interactive web portal showcasing renewable energy products and services. Built responsive grid layouts for mobile, tablet, and desktop screens.',
+    description: 'Solar, EV and smart-home platform with product catalogue, customer accounts and an admin dashboard. React and TypeScript front end with Supabase backend.',
     image: '/project-futurehome.jpg',
     category: 'Web Development',
-    tech: ['HTML5', 'CSS3', 'Tailwind', 'JavaScript'],
+    tech: ['React', 'TypeScript', 'Tailwind CSS', 'Supabase'],
     github: 'https://github.com/nawalkhanz08-commits/futurehome',
     demo: '/demo/futurehome/'
   },
@@ -19,17 +19,17 @@ const projects = [
     description: 'Netflix-style streaming interface with live show data and real posters fetched from the free TVMaze API, plus instant search.',
     image: '/project-streamflix.jpg',
     category: 'Web Development',
-    tech: ['React.js', 'JavaScript', 'Tailwind CSS', 'REST API'],
+    tech: ['HTML5', 'CSS3', 'JavaScript', 'REST API'],
     github: 'https://github.com/nawalkhanz08-commits',
     demo: '/demo/netflix/'
   },
   {
     id: 3,
     title: 'Coffee Shop Interactive App',
-    description: 'An engaging storefront website highlighting featured products, menus, and business info with smooth scrolling, intuitive UI navigation, and responsive media queries.',
+    description: 'Coffee shop website with menu, live order calculator and WhatsApp ordering: customers pick a drink, add their details and the order arrives on WhatsApp.',
     image: '/project-coffee.jpg',
     category: 'Web Development',
-    tech: ['HTML5', 'CSS3', 'JavaScript'],
+    tech: ['HTML5', 'CSS3', 'JavaScript', 'WhatsApp Order'],
     github: 'https://github.com/nawalkhanz08-commits',
     demo: '/demo/coffee/'
   },
