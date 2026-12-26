@@ -111,7 +111,7 @@ export const Projects = () => {
           <h2 className="text-[32px] md:text-5xl font-bold text-white mb-6 text-center w-full tracking-wide">
             Featured <span className="text-primary">Projects</span>
           </h2>
-          <div className="w-24 h-1.5 bg-gradient-to-r from-primary to-blue-600 mx-auto rounded-full mb-16" />
+          <div className="w-24 h-1.5 bg-gradient-to-r from-cyan-500 to-blue-600 mx-auto rounded-full mb-16" />
         </motion.div>
 
         <motion.div layout className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -145,7 +145,7 @@ export const Projects = () => {
                       </span>
                     </div>
                     {project.demo && project.demo !== '#' && (
-                      <a href={project.demo} target="_blank" rel="noreferrer" className="inline-flex items-center justify-center px-5 py-2.5 rounded-xl bg-gradient-to-r from-primary to-blue-600 text-white font-semibold text-sm hover:scale-[1.03] transition-transform">
+                      <a href={project.demo} target="_blank" rel="noreferrer" className="inline-flex items-center justify-center px-5 py-2.5 rounded-xl bg-gradient-to-r from-cyan-500 to-blue-600 text-white font-semibold text-sm hover:scale-[1.03] transition-transform">
                         Live Demo
                       </a>
                     )}
@@ -169,7 +169,7 @@ export const Projects = () => {
                       ))}
                     </div>
                     {project.demo && project.demo !== '#' && (
-                      <a href={project.demo} target="_blank" rel="noreferrer" className="inline-flex items-center justify-center px-5 py-2.5 rounded-xl bg-gradient-to-r from-primary to-blue-600 text-white font-semibold text-sm hover:scale-[1.03] transition-transform">
+                      <a href={project.demo} target="_blank" rel="noreferrer" className="inline-flex items-center justify-center px-5 py-2.5 rounded-xl bg-gradient-to-r from-cyan-500 to-blue-600 text-white font-semibold text-sm hover:scale-[1.03] transition-transform">
                         Live Demo
                       </a>
                     )}

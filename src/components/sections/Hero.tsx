@@ -75,7 +75,7 @@ export const Hero = () => {
               initial={{ opacity: 0, y: 30 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, ease: "easeOut", delay: 0.2 }}
-              className="text-[40px] sm:text-[50px] md:text-[60px] lg:text-[70px] font-black leading-[1.15] mb-8 tracking-tight bg-clip-text text-transparent bg-gradient-to-b from-blue-300 to-primary drop-shadow-[0_0_20px_rgba(59,130,246,0.4)] pb-2 min-h-[95px] sm:min-h-[115px] md:min-h-[140px] lg:min-h-[160px] flex items-center lg:items-start"
+              className="text-[40px] sm:text-[50px] md:text-[60px] lg:text-[70px] font-black leading-[1.15] mb-8 tracking-tight text-cyan-300 drop-shadow-[0_0_20px_rgba(59,130,246,0.4)] pb-2 min-h-[95px] sm:min-h-[115px] md:min-h-[140px] lg:min-h-[160px] flex items-center lg:items-start"
             >
               <TypeAnimation
                 sequence={[
@@ -114,7 +114,7 @@ export const Hero = () => {
               {/* Primary Button */}
               <a 
                 href="#projects"
-                className="group relative flex items-center justify-center gap-2 px-8 py-4 w-full sm:w-auto rounded-xl bg-gradient-to-r from-primary to-blue-600 text-white font-medium text-lg overflow-hidden transition-all duration-300 hover:scale-[1.02] hover:shadow-[0_0_25px_rgba(59,130,246,0.5)]"
+                className="group relative flex items-center justify-center gap-2 px-8 py-4 w-full sm:w-auto rounded-xl bg-gradient-to-r from-cyan-500 to-blue-600 text-white font-medium text-lg overflow-hidden transition-all duration-300 hover:scale-[1.02] hover:shadow-[0_0_25px_rgba(59,130,246,0.5)]"
               >
                 <div className="absolute inset-0 bg-white/20 translate-y-full group-hover:translate-y-0 transition-transform duration-300 ease-out"></div>
                 <span className="relative z-10">View Projects</span>
