@@ -32,10 +32,6 @@ export const Showreel = () => {
         </motion.div>
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 mt-8">
           {[
-            { src: '/video-logo.mp4', title: 'Logo Design' },
-            { src: '/video-reels.mp4', title: 'Reels & Shorts Editing' },
-            { src: '/video-web.mp4', title: 'Website Design' },
-            { src: '/video-thumb.mp4', title: 'YouTube Thumbnails' },
             { src: '/video-logos.mp4', title: 'Premium Logo Designs' },
           ].map((v) => (
             <div key={v.src} className="glass rounded-3xl overflow-hidden border border-white/10">
