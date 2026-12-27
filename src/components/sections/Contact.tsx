@@ -1,7 +1,7 @@
 import { motion, AnimatePresence } from 'framer-motion';
 import { Mail, CheckCircle2 } from 'lucide-react';
 import { Github } from '../ui/Icons';
-import { FaWhatsapp } from 'react-icons/fa';
+import { FaWhatsapp, FaLinkedin } from 'react-icons/fa';
 import { useState } from 'react';
 
 export const Contact = () => {
@@ -105,7 +105,14 @@ export const Contact = () => {
               >
                 <Github size={24} />
               </a>
-              {/* Additional socials can be added here if needed */}
+              <a 
+                href="https://www.linkedin.com/in/nawal-khan-23a389420/"
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="w-14 h-14 rounded-full glass border border-white/10 flex items-center justify-center text-white hover:text-primary hover:border-primary hover:scale-110 transition-all duration-300"
+              >
+                <FaLinkedin size={24} />
+              </a>
             </div>
           </div>
 

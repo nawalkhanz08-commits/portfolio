@@ -16,6 +16,17 @@ const experiences = [
     ]
   },
   {
+    id: 4,
+    title: 'Programmer Intern — itech',
+    date: 'Apr 2024 – Present • Lahore, Pakistan',
+    icon: Briefcase,
+    description: '',
+    details: [
+      'Programming internship at itech, working on web development and design tasks.',
+      'Hands-on practice with HTML, CSS, JavaScript and responsive page layouts.'
+    ]
+  },
+  {
     id: 1,
     title: 'Web Development Contractor',
     date: 'US-Based Company',
