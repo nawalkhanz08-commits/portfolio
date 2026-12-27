@@ -183,7 +183,7 @@ export const Resume = () => {
                   <GraduationCap size={20} className="text-primary" /> Education & Certs
                 </h4>
                 <p className="text-secondary-text text-sm mb-2"><strong className="text-white">Diploma in Web Dev & AI</strong> - 2026</p>
-                <p className="text-secondary-text text-sm"><strong className="text-white">Intermediate</strong> - In Progress</p>
+                <p className="text-secondary-text text-sm"><strong className="text-white">Intermediate, Queen Mary Graduate College</strong> - In Progress</p>
               </div>
               <div>
                 <h4 className="flex items-center gap-2 text-xl font-semibold text-white mb-3">
